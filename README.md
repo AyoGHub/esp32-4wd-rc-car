@@ -22,6 +22,7 @@ A Bluetooth-controlled RC car implementing the ESP32 Board
 - Breadboard
 - Jumper wires
 - 4 wheels and a chassis
+- 9 V ENEGEON rechargeable battery
   
 ## System Design, Wiring and Power
 
